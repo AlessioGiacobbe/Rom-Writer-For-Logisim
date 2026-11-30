@@ -88,5 +88,6 @@
       "electron/main.js",
       "out/**/*"
     ]
-  }
+  },
+  "packageManager": "yarn@1.22.22"
 }
